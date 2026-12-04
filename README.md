@@ -9,6 +9,7 @@ Outside work I mostly write C, and I enjoy experimenting with operating systems 
 - SuperH (SH-4): Sega Dreamcast.
 - PowerPC: Linux on PlayStation 3 (where I explored SPU programming), Xbox 360, and Wii U; Linux and NetBSD on Nintendo Wii.
 - RISC-V: Milk-V Duo with the CV1800B SoC, a compact Linux-capable development board.
+- MPIS:  Ubiquiti EdgeRouter ER-X 
 
 I run a home lab built around second-hand carrier-grade gear: old Cisco and Juniper routers and switches. Running real IOS and Junos on retired hardware is a cheap way to learn how production networks behave, including the quirks and failure modes that vendor docs gloss over.
 
