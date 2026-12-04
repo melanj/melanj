@@ -4,11 +4,11 @@ I've been writing code since 2001 and working professionally since 2011. Most of
 
 My first language was VB6, followed by C and Pascal. That background shaped the systems-level work I still prefer. Professionally, Java has been my main language, most recently building Java and Go microservices on Kubernetes.
 
-Outside work I mostly write C, and I like targets that are awkward: tight memory budgets, heterogeneous CPU topologies, and architectures beyond x86 and ARM.
+Outside work I mostly write C, and I enjoy experimenting with operating systems on unconventional hardware, particularly architectures beyond the usual x86 and ARM ecosystems. My collection includes several interesting platforms:
 
-- PowerPC: Linux and NetBSD userland and kernel-adjacent work on PlayStation 3, Wii, and WiiU.
-- Cell BE: The PS3 is where I learned SPU programming. Managing local store, DMA, and work partitioning across SPEs taught me a lot about parallelism and hand-optimizing for a specific microarchitecture.
-- RISC-V: In mid-July 2026 I got my first RISC-V hardware, a small Linux-capable SBC. It's the newest addition to the board collection.
+- SuperH (SH-4): Sega Dreamcast.
+- PowerPC: Linux on PlayStation 3 (where I explored SPU programming), Xbox 360, and Wii U; Linux and NetBSD on Nintendo Wii.
+- RISC-V: Milk-V Duo with the CV1800B SoC, a compact Linux-capable development board.
 
 I run a home lab built around second-hand carrier-grade gear: old Cisco and Juniper routers and switches. Running real IOS and Junos on retired hardware is a cheap way to learn how production networks behave, including the quirks and failure modes that vendor docs gloss over.
 
